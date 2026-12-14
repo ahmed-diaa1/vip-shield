@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.sqlite3
+models/*.joblib
+.env
+
+.secret_key
+*.db
+.venv/
+__pycache__/
+.pytest_cache/
+# real corpora may not be redistributable: commit only data/frozen/MANIFEST.json
+data/real/*.csv
+data/real/raw/
+data/frozen/test.csv
+data/sources.csv
+reports/errors_*.csv

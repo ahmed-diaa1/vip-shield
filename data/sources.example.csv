@@ -1,0 +1,2 @@
+source,description,url,license,accessed,redistributable,notes
+EXAMPLE_arabic_sms,Arabic SMS phishing/legitimate with URLs,https://example.org/dataset,CC-BY-4.0,2026-11-02,yes,fill one row per source; copy this file to data/sources.csv

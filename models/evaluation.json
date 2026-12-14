@@ -1,0 +1,437 @@
+{
+  "dataset": {
+    "file": "phishing_synthetic_v2.csv",
+    "rows": 2700,
+    "families": 60,
+    "phishing_rows": 1350,
+    "legitimate_rows": 1350,
+    "synthetic": true
+  },
+  "grouped_cv_unseen_scenarios_ml_only": {
+    "precision": 0.782,
+    "recall": 0.75,
+    "f1": 0.766,
+    "accuracy": 0.77,
+    "confusion": {
+      "tn": 1068,
+      "fp": 282,
+      "fn": 338,
+      "tp": 1012
+    }
+  },
+  "grouped_cv_by_language": {
+    "en": {
+      "precision": 0.792,
+      "recall": 0.738,
+      "f1": 0.764,
+      "accuracy": 0.772,
+      "confusion": {
+        "tn": 544,
+        "fp": 131,
+        "fn": 177,
+        "tp": 498
+      }
+    },
+    "ar": {
+      "precision": 0.773,
+      "recall": 0.761,
+      "f1": 0.767,
+      "accuracy": 0.769,
+      "confusion": {
+        "tn": 524,
+        "fp": 151,
+        "fn": 161,
+        "tp": 514
+      }
+    }
+  },
+  "random_cv_leaky": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "confusion": {
+      "tn": 1350,
+      "fp": 0,
+      "fn": 0,
+      "tp": 1350
+    }
+  },
+  "hybrid_ml_rules_flag_at_35": {
+    "precision": 0.789,
+    "recall": 0.797,
+    "f1": 0.793,
+    "accuracy": 0.792,
+    "confusion": {
+      "tn": 1062,
+      "fp": 288,
+      "fn": 274,
+      "tp": 1076
+    }
+  },
+  "hybrid_ml_rules_flag_at_70": {
+    "precision": 1.0,
+    "recall": 0.15,
+    "f1": 0.261,
+    "accuracy": 0.575,
+    "confusion": {
+      "tn": 1350,
+      "fp": 0,
+      "fn": 1147,
+      "tp": 203
+    }
+  },
+  "rules_only_baseline": {
+    "precision": 1.0,
+    "recall": 0.138,
+    "f1": 0.242,
+    "accuracy": 0.569,
+    "confusion": {
+      "tn": 1350,
+      "fp": 0,
+      "fn": 1164,
+      "tp": 186
+    }
+  },
+  "weakest_families_grouped_cv": [
+    {
+      "family": "en_ceo_fraud",
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.0
+    },
+    {
+      "family": "ar_login_alert",
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.022
+    },
+    {
+      "family": "en_invoice",
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.022
+    },
+    {
+      "family": "ar_card_block",
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.289
+    },
+    {
+      "family": "ar_otp_request",
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.311
+    },
+    {
+      "family": "ar_invoice",
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.333
+    }
+  ],
+  "per_family": {
+    "ar_appointment": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_bank_notice": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.578
+    },
+    "ar_bill": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_card_block": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.289
+    },
+    "ar_ceo_fraud": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.467
+    },
+    "ar_crypto": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_delivery": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_friend": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.578
+    },
+    "ar_gov_fine": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_invoice": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.333
+    },
+    "ar_invoice_ok": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_job": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_login_alert": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.022
+    },
+    "ar_meeting": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_newsletter": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_order": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.644
+    },
+    "ar_otp_notice": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.356
+    },
+    "ar_otp_request": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.311
+    },
+    "ar_prize": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_promo": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_receipt": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.933
+    },
+    "ar_reset_notice": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.333
+    },
+    "ar_security_tip": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.4
+    },
+    "ar_social_dm": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_subscription": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_suspend": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_tech_support": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_university": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.889
+    },
+    "ar_wallet": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "ar_work_request": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.933
+    },
+    "en_appointment": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.978
+    },
+    "en_bank_notice": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.511
+    },
+    "en_bill": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "en_card_block": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "en_ceo_fraud": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.0
+    },
+    "en_crypto": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "en_delivery_fee": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "en_friend": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.844
+    },
+    "en_inheritance": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.622
+    },
+    "en_invoice": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.022
+    },
+    "en_invoice_ok": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "en_job_scam": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.733
+    },
+    "en_login_alert": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.667
+    },
+    "en_meeting": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "en_newsletter": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.711
+    },
+    "en_order_update": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.956
+    },
+    "en_otp_notice": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.378
+    },
+    "en_otp_request": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.378
+    },
+    "en_prize": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "en_promo": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "en_receipt": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.711
+    },
+    "en_reset_notice": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.778
+    },
+    "en_security_tip": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.556
+    },
+    "en_social_dm": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 0.644
+    },
+    "en_subscription": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "en_suspend": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "en_tax_refund": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "en_tech_support": {
+      "label": "phishing",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "en_university": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 1.0
+    },
+    "en_work_request": {
+      "label": "legitimate",
+      "n": 45,
+      "correct_rate": 0.667
+    }
+  },
+  "warning": "Synthetic template data: all numbers demonstrate the methodology only. Re-run with a real, licensed, de-identified corpus before making accuracy claims."
+}
